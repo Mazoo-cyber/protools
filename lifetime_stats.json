@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 5,
-  "losses": 12,
+  "wins": 8,
+  "losses": 17,
   "breakevens": 0,
-  "net_r": -3.677,
+  "net_r": -2.313,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -191,6 +191,94 @@
       "r": -1.038,
       "book": "watch",
       "ts": 1795899080966
+    },
+    "DOTUSDT|SHORT|1795817175462": {
+      "sym": "DOTUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_TRAIL",
+      "res": "W",
+      "r": 2.167,
+      "book": "watch",
+      "ts": 1795911847205
+    },
+    "LITUSDT|SHORT|1795817175462": {
+      "sym": "LITUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_TRAIL",
+      "res": "W",
+      "r": 1.699,
+      "book": "watch",
+      "ts": 1795911847205
+    },
+    "WIFUSDT|LONG|1795884457003": {
+      "sym": "WIFUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "B",
+      "trade_status": "CLOSED_TP3",
+      "res": "W",
+      "r": 2.746,
+      "book": "watch",
+      "ts": 1795911847205
+    },
+    "FARTCOINUSDT|SHORT|1795870795881": {
+      "sym": "FARTCOINUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.047,
+      "book": "watch",
+      "ts": 1795911847205
+    },
+    "OPUSDT|SHORT|1795870795881": {
+      "sym": "OPUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.056,
+      "book": "watch",
+      "ts": 1795911847205
+    },
+    "HEIUSDT|SHORT|1795884457003": {
+      "sym": "HEIUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.037,
+      "book": "watch",
+      "ts": 1795911847205
+    },
+    "ONDOUSDT|SHORT|1795899076323": {
+      "sym": "ONDOUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.061,
+      "book": "watch",
+      "ts": 1795911847205
+    },
+    "WCTUSDT|SHORT|1795899076323": {
+      "sym": "WCTUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.047,
+      "book": "watch",
+      "ts": 1795911847205
     }
   },
   "exec": {
@@ -201,11 +289,11 @@
     "count": 2
   },
   "watch": {
-    "wins": 4,
-    "losses": 11,
+    "wins": 7,
+    "losses": 16,
     "breakevens": 0,
-    "net_r": -5.045,
-    "count": 15
+    "net_r": -3.681,
+    "count": 23
   },
   "by_grade": {
     "A": {
@@ -216,18 +304,18 @@
       "count": 3
     },
     "B": {
-      "wins": 2,
-      "losses": 1,
+      "wins": 3,
+      "losses": 4,
       "breakevens": 0,
-      "net_r": 3.689,
-      "count": 3
+      "net_r": 2.692,
+      "count": 7
     },
     "C": {
-      "wins": 2,
-      "losses": 9,
+      "wins": 4,
+      "losses": 11,
       "breakevens": 0,
-      "net_r": -7.709,
-      "count": 11
+      "net_r": -5.348,
+      "count": 15
     },
     "unknown": {
       "wins": 0,
@@ -237,5 +325,5 @@
       "count": 0
     }
   },
-  "updated_at": "2026-11-28 23:51"
+  "updated_at": "2026-11-29 03:24"
 }

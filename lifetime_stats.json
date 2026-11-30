@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 38,
-  "losses": 62,
+  "wins": 41,
+  "losses": 69,
   "breakevens": 0,
-  "net_r": -7.01,
+  "net_r": -9.033,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -1104,6 +1104,116 @@
       "r": -1.063,
       "book": "watch",
       "ts": 1795985600049
+    },
+    "COLLECTUSDT|LONG|1795828330146": {
+      "sym": "COLLECTUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "B",
+      "trade_status": "CLOSED_TRAIL",
+      "res": "W",
+      "r": 2.015,
+      "book": "watch",
+      "ts": 1795998632427
+    },
+    "BCHUSDT|LONG|1795942188235": {
+      "sym": "BCHUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "B",
+      "trade_status": "CLOSED_TRAIL",
+      "res": "W",
+      "r": 1.561,
+      "book": "watch",
+      "ts": 1795998632427
+    },
+    "1000PEPEUSDT|LONG|1795942188235": {
+      "sym": "1000PEPEUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_TRAIL",
+      "res": "W",
+      "r": 1.852,
+      "book": "watch",
+      "ts": 1795998632427
+    },
+    "XRPUSDT|LONG|1795970779337": {
+      "sym": "XRPUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.063,
+      "book": "watch",
+      "ts": 1795998632427
+    },
+    "BTCUSDT|LONG|1795970779337": {
+      "sym": "BTCUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.048,
+      "book": "watch",
+      "ts": 1795998632427
+    },
+    "PAXGUSDT|SHORT|1795914389285": {
+      "sym": "PAXGUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.161,
+      "book": "watch",
+      "ts": 1795998632427
+    },
+    "LTCUSDT|LONG|1795985596558": {
+      "sym": "LTCUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.042,
+      "book": "watch",
+      "ts": 1795998632427
+    },
+    "ONDOUSDT|LONG|1795985596558": {
+      "sym": "ONDOUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.052,
+      "book": "watch",
+      "ts": 1795998632427
+    },
+    "WIFUSDT|LONG|1795985596558": {
+      "sym": "WIFUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.046,
+      "book": "watch",
+      "ts": 1795998632427
+    },
+    "UNIUSDT|LONG|1795985596558": {
+      "sym": "UNIUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.039,
+      "book": "watch",
+      "ts": 1795998632427
     }
   },
   "exec": {
@@ -1114,11 +1224,11 @@
     "count": 5
   },
   "watch": {
-    "wins": 36,
-    "losses": 59,
+    "wins": 39,
+    "losses": 66,
     "breakevens": 0,
-    "net_r": -7.036,
-    "count": 95
+    "net_r": -9.059,
+    "count": 105
   },
   "by_grade": {
     "A": {
@@ -1130,17 +1240,17 @@
     },
     "B": {
       "wins": 17,
-      "losses": 25,
+      "losses": 27,
       "breakevens": 0,
-      "net_r": 3.162,
-      "count": 42
+      "net_r": 1.057,
+      "count": 44
     },
     "C": {
-      "wins": 15,
-      "losses": 29,
+      "wins": 18,
+      "losses": 34,
       "breakevens": 0,
-      "net_r": -8.892,
-      "count": 44
+      "net_r": -8.81,
+      "count": 52
     },
     "unknown": {
       "wins": 0,
@@ -1150,5 +1260,5 @@
       "count": 0
     }
   },
-  "updated_at": "2026-11-29 23:53"
+  "updated_at": "2026-11-30 03:30"
 }

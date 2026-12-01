@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 83,
-  "losses": 159,
+  "wins": 85,
+  "losses": 165,
   "breakevens": 0,
-  "net_r": -41.025,
+  "net_r": -44.91,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -2666,6 +2666,94 @@
       "r": -1.049,
       "book": "watch",
       "ts": 1796121533935
+    },
+    "LINKUSDT|LONG|1795870795881": {
+      "sym": "LINKUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_EXPIRY",
+      "res": "W",
+      "r": 0.199,
+      "book": "watch",
+      "ts": 1796134130938
+    },
+    "ETHUSDT|LONG|1795957206039": {
+      "sym": "ETHUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_TRAIL",
+      "res": "W",
+      "r": 2.163,
+      "book": "watch",
+      "ts": 1796134130938
+    },
+    "SOLUSDT|SHORT|1796089245500": {
+      "sym": "SOLUSDT",
+      "side": "SHORT",
+      "grade": "A",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.049,
+      "book": "watch",
+      "ts": 1796134130938
+    },
+    "XPLUSDT|SHORT|1796089245500": {
+      "sym": "XPLUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.06,
+      "book": "watch",
+      "ts": 1796134130938
+    },
+    "GRAMUSDT|SHORT|1796089245500": {
+      "sym": "GRAMUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.036,
+      "book": "watch",
+      "ts": 1796134130938
+    },
+    "TRUMPUSDT|SHORT|1796121530239": {
+      "sym": "TRUMPUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.038,
+      "book": "watch",
+      "ts": 1796134130938
+    },
+    "ELSAUSDT|LONG|1796121530239": {
+      "sym": "ELSAUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "C",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.019,
+      "book": "watch",
+      "ts": 1796134130938
+    },
+    "ENSOUSDT|SHORT|1796121530239": {
+      "sym": "ENSOUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "C",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.045,
+      "book": "watch",
+      "ts": 1796134130938
     }
   },
   "exec": {
@@ -2676,33 +2764,33 @@
     "count": 9
   },
   "watch": {
-    "wins": 80,
-    "losses": 153,
+    "wins": 82,
+    "losses": 159,
     "breakevens": 0,
-    "net_r": -41.498,
-    "count": 233
+    "net_r": -45.383,
+    "count": 241
   },
   "by_grade": {
     "A": {
       "wins": 12,
-      "losses": 15,
+      "losses": 16,
       "breakevens": 0,
-      "net_r": 1.598,
-      "count": 27
+      "net_r": 0.549,
+      "count": 28
     },
     "B": {
       "wins": 36,
-      "losses": 69,
+      "losses": 72,
       "breakevens": 0,
-      "net_r": -13.696,
-      "count": 105
+      "net_r": -16.789,
+      "count": 108
     },
     "C": {
-      "wins": 35,
-      "losses": 75,
+      "wins": 37,
+      "losses": 77,
       "breakevens": 0,
-      "net_r": -28.927,
-      "count": 110
+      "net_r": -28.67,
+      "count": 114
     },
     "unknown": {
       "wins": 0,
@@ -2712,5 +2800,5 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-01 13:38"
+  "updated_at": "2026-12-01 17:08"
 }

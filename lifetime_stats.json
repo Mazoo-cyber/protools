@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 86,
-  "losses": 169,
+  "wins": 89,
+  "losses": 176,
   "breakevens": 0,
-  "net_r": -48.386,
+  "net_r": -53.312,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -2809,6 +2809,116 @@
       "r": -1.165,
       "book": "watch",
       "ts": 1796147701266
+    },
+    "ARXUSDT|SHORT|1796031012121": {
+      "sym": "ARXUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.026,
+      "book": "watch",
+      "ts": 1796162289815
+    },
+    "CAPUSDT|SHORT|1796089245500": {
+      "sym": "CAPUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.024,
+      "book": "watch",
+      "ts": 1796162289815
+    },
+    "ASTERUSDT|SHORT|1796089245500": {
+      "sym": "ASTERUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_BE",
+      "res": "W",
+      "r": 0.683,
+      "book": "watch",
+      "ts": 1796162289815
+    },
+    "OPGUSDT|LONG|1796089245500": {
+      "sym": "OPGUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.028,
+      "book": "watch",
+      "ts": 1796162289815
+    },
+    "ATOMUSDT|SHORT|1796121530239": {
+      "sym": "ATOMUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.059,
+      "book": "watch",
+      "ts": 1796162289815
+    },
+    "INJUSDT|SHORT|1796121530239": {
+      "sym": "INJUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_BE",
+      "res": "W",
+      "r": 0.745,
+      "book": "watch",
+      "ts": 1796162289815
+    },
+    "PYTHUSDT|SHORT|1796134127032": {
+      "sym": "PYTHUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.027,
+      "book": "watch",
+      "ts": 1796162289815
+    },
+    "RESOLVUSDT|LONG|1796147697304": {
+      "sym": "RESOLVUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_BE",
+      "res": "W",
+      "r": 0.916,
+      "book": "watch",
+      "ts": 1796162289815
+    },
+    "ETHFIUSDT|SHORT|1796147697304": {
+      "sym": "ETHFIUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.05,
+      "book": "watch",
+      "ts": 1796162289815
+    },
+    "ARBUSDT|SHORT|1796147697304": {
+      "sym": "ARBUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.056,
+      "book": "watch",
+      "ts": 1796162289815
     }
   },
   "exec": {
@@ -2819,11 +2929,11 @@
     "count": 9
   },
   "watch": {
-    "wins": 83,
-    "losses": 163,
+    "wins": 86,
+    "losses": 170,
     "breakevens": 0,
-    "net_r": -48.859,
-    "count": 246
+    "net_r": -53.785,
+    "count": 256
   },
   "by_grade": {
     "A": {
@@ -2834,18 +2944,18 @@
       "count": 28
     },
     "B": {
-      "wins": 37,
-      "losses": 73,
+      "wins": 38,
+      "losses": 75,
       "breakevens": 0,
-      "net_r": -16.902,
-      "count": 110
+      "net_r": -18.036,
+      "count": 113
     },
     "C": {
-      "wins": 37,
-      "losses": 80,
+      "wins": 39,
+      "losses": 85,
       "breakevens": 0,
-      "net_r": -32.033,
-      "count": 117
+      "net_r": -35.825,
+      "count": 124
     },
     "unknown": {
       "wins": 0,
@@ -2855,5 +2965,5 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-01 20:55"
+  "updated_at": "2026-12-02 00:58"
 }

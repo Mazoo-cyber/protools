@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 85,
-  "losses": 165,
+  "wins": 86,
+  "losses": 169,
   "breakevens": 0,
-  "net_r": -44.91,
+  "net_r": -48.386,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -2754,6 +2754,61 @@
       "r": -1.045,
       "book": "watch",
       "ts": 1796134130938
+    },
+    "TIAUSDT|SHORT|1795985596558": {
+      "sym": "TIAUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.036,
+      "book": "watch",
+      "ts": 1796147701266
+    },
+    "PARTIUSDT|LONG|1796071979166": {
+      "sym": "PARTIUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_BE",
+      "res": "W",
+      "r": 0.907,
+      "book": "watch",
+      "ts": 1796147701266
+    },
+    "VVVUSDT|LONG|1796121530239": {
+      "sym": "VVVUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.02,
+      "book": "watch",
+      "ts": 1796147701266
+    },
+    "PAXGUSDT|LONG|1796121530239": {
+      "sym": "PAXGUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.162,
+      "book": "watch",
+      "ts": 1796147701266
+    },
+    "XAUTUSDT|LONG|1796121530239": {
+      "sym": "XAUTUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.165,
+      "book": "watch",
+      "ts": 1796147701266
     }
   },
   "exec": {
@@ -2764,11 +2819,11 @@
     "count": 9
   },
   "watch": {
-    "wins": 82,
-    "losses": 159,
+    "wins": 83,
+    "losses": 163,
     "breakevens": 0,
-    "net_r": -45.383,
-    "count": 241
+    "net_r": -48.859,
+    "count": 246
   },
   "by_grade": {
     "A": {
@@ -2779,18 +2834,18 @@
       "count": 28
     },
     "B": {
-      "wins": 36,
-      "losses": 72,
+      "wins": 37,
+      "losses": 73,
       "breakevens": 0,
-      "net_r": -16.789,
-      "count": 108
+      "net_r": -16.902,
+      "count": 110
     },
     "C": {
       "wins": 37,
-      "losses": 77,
+      "losses": 80,
       "breakevens": 0,
-      "net_r": -28.67,
-      "count": 114
+      "net_r": -32.033,
+      "count": 117
     },
     "unknown": {
       "wins": 0,
@@ -2800,5 +2855,5 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-01 17:08"
+  "updated_at": "2026-12-01 20:55"
 }

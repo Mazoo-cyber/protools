@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
   "wins": 74,
-  "losses": 122,
+  "losses": 124,
   "breakevens": 0,
-  "net_r": -15.087,
+  "net_r": -17.185,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -2160,6 +2160,28 @@
       "r": -1.036,
       "book": "watch",
       "ts": 1796085762352
+    },
+    "ETHFIUSDT|SHORT|1796058115046": {
+      "sym": "ETHFIUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.051,
+      "book": "watch",
+      "ts": 1796089252782
+    },
+    "ZAMAUSDT|SHORT|1796071979166": {
+      "sym": "ZAMAUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "C",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.047,
+      "book": "watch",
+      "ts": 1796089252782
     }
   },
   "exec": {
@@ -2171,10 +2193,10 @@
   },
   "watch": {
     "wins": 71,
-    "losses": 117,
+    "losses": 119,
     "breakevens": 0,
-    "net_r": -16.603,
-    "count": 188
+    "net_r": -18.701,
+    "count": 190
   },
   "by_grade": {
     "A": {
@@ -2186,10 +2208,10 @@
     },
     "B": {
       "wins": 32,
-      "losses": 47,
+      "losses": 49,
       "breakevens": 0,
-      "net_r": 2.937,
-      "count": 79
+      "net_r": 0.839,
+      "count": 81
     },
     "C": {
       "wins": 30,
@@ -2206,5 +2228,5 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-01 03:42"
+  "updated_at": "2026-12-01 04:40"
 }

@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
   "wins": 90,
-  "losses": 182,
+  "losses": 183,
   "breakevens": 0,
-  "net_r": -58.432,
+  "net_r": -59.477,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -2996,6 +2996,17 @@
       "r": -1.025,
       "book": "watch",
       "ts": 1796174412363
+    },
+    "FOLKSUSDT|LONG|1796134127032": {
+      "sym": "FOLKSUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "C",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.045,
+      "book": "watch",
+      "ts": 1796176893179
     }
   },
   "exec": {
@@ -3007,10 +3018,10 @@
   },
   "watch": {
     "wins": 87,
-    "losses": 176,
+    "losses": 177,
     "breakevens": 0,
-    "net_r": -58.905,
-    "count": 263
+    "net_r": -59.95,
+    "count": 264
   },
   "by_grade": {
     "A": {
@@ -3022,10 +3033,10 @@
     },
     "B": {
       "wins": 38,
-      "losses": 78,
+      "losses": 79,
       "breakevens": 0,
-      "net_r": -21.143,
-      "count": 116
+      "net_r": -22.188,
+      "count": 117
     },
     "C": {
       "wins": 40,
@@ -3042,5 +3053,5 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-02 04:20"
+  "updated_at": "2026-12-02 05:01"
 }

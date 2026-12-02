@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
   "wins": 90,
-  "losses": 180,
+  "losses": 182,
   "breakevens": 0,
-  "net_r": -56.361,
+  "net_r": -58.432,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -2974,6 +2974,28 @@
       "r": -1.038,
       "book": "watch",
       "ts": 1796168539387
+    },
+    "NEARUSDT|LONG|1796162285914": {
+      "sym": "NEARUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.046,
+      "book": "watch",
+      "ts": 1796174412363
+    },
+    "HANAUSDT|LONG|1796168535383": {
+      "sym": "HANAUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.025,
+      "book": "watch",
+      "ts": 1796174412363
     }
   },
   "exec": {
@@ -2985,10 +3007,10 @@
   },
   "watch": {
     "wins": 87,
-    "losses": 174,
+    "losses": 176,
     "breakevens": 0,
-    "net_r": -56.834,
-    "count": 261
+    "net_r": -58.905,
+    "count": 263
   },
   "by_grade": {
     "A": {
@@ -3000,17 +3022,17 @@
     },
     "B": {
       "wins": 38,
-      "losses": 77,
+      "losses": 78,
       "breakevens": 0,
-      "net_r": -20.118,
-      "count": 115
+      "net_r": -21.143,
+      "count": 116
     },
     "C": {
       "wins": 40,
-      "losses": 87,
+      "losses": 88,
       "breakevens": 0,
-      "net_r": -36.792,
-      "count": 127
+      "net_r": -37.838,
+      "count": 128
     },
     "unknown": {
       "wins": 0,
@@ -3020,5 +3042,5 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-02 02:42"
+  "updated_at": "2026-12-02 04:20"
 }

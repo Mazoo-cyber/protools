@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 100,
-  "losses": 209,
+  "wins": 103,
+  "losses": 217,
   "breakevens": 0,
-  "net_r": -70.134,
+  "net_r": -75.116,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -3403,43 +3403,164 @@
       "r": -1.054,
       "book": "watch",
       "ts": 1796220694285
+    },
+    "APTUSDT|SHORT|1795970779337": {
+      "sym": "APTUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_EXPIRY",
+      "res": "W",
+      "r": 0.215,
+      "book": "watch",
+      "ts": 1796234001275
+    },
+    "WCTUSDT|SHORT|1796001260293": {
+      "sym": "WCTUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "C",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.021,
+      "book": "watch",
+      "ts": 1796234001275
+    },
+    "AEROUSDT|SHORT|1796121530239": {
+      "sym": "AEROUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_BE",
+      "res": "W",
+      "r": 1.042,
+      "book": "watch",
+      "ts": 1796234001275
+    },
+    "ICPUSDT|SHORT|1796176887806": {
+      "sym": "ICPUSDT",
+      "side": "SHORT",
+      "grade": "A",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.061,
+      "book": "exec",
+      "ts": 1796234001275
+    },
+    "SYRUPUSDT|SHORT|1796176887806": {
+      "sym": "SYRUPUSDT",
+      "side": "SHORT",
+      "grade": "A",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.041,
+      "book": "watch",
+      "ts": 1796234001275
+    },
+    "TIAUSDT|SHORT|1796176887806": {
+      "sym": "TIAUSDT",
+      "side": "SHORT",
+      "grade": "A",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.052,
+      "book": "watch",
+      "ts": 1796234001275
+    },
+    "MELANIAUSDT|LONG|1796176887806": {
+      "sym": "MELANIAUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.033,
+      "book": "watch",
+      "ts": 1796234001275
+    },
+    "HUSDT|SHORT|1796207463897": {
+      "sym": "HUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "C",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.023,
+      "book": "watch",
+      "ts": 1796234001275
+    },
+    "HANAUSDT|LONG|1796207463897": {
+      "sym": "HANAUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.018,
+      "book": "watch",
+      "ts": 1796234001275
+    },
+    "MMTUSDT|SHORT|1796220690650": {
+      "sym": "MMTUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.024,
+      "book": "watch",
+      "ts": 1796234001275
+    },
+    "SPACEUSDT|LONG|1796220690650": {
+      "sym": "SPACEUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_TRAIL",
+      "res": "W",
+      "r": 2.034,
+      "book": "watch",
+      "ts": 1796234001275
     }
   },
   "exec": {
     "wins": 3,
-    "losses": 7,
+    "losses": 8,
     "breakevens": 0,
-    "net_r": -0.581,
-    "count": 10
+    "net_r": -1.642,
+    "count": 11
   },
   "watch": {
-    "wins": 97,
-    "losses": 202,
+    "wins": 100,
+    "losses": 209,
     "breakevens": 0,
-    "net_r": -69.553,
-    "count": 299
+    "net_r": -73.474,
+    "count": 309
   },
   "by_grade": {
     "A": {
       "wins": 14,
-      "losses": 19,
+      "losses": 22,
       "breakevens": 0,
-      "net_r": 2.536,
-      "count": 33
+      "net_r": -0.618,
+      "count": 36
     },
     "B": {
-      "wins": 41,
-      "losses": 89,
+      "wins": 42,
+      "losses": 91,
       "breakevens": 0,
-      "net_r": -27.607,
-      "count": 130
+      "net_r": -28.612,
+      "count": 133
     },
     "C": {
-      "wins": 45,
-      "losses": 101,
+      "wins": 47,
+      "losses": 104,
       "breakevens": 0,
-      "net_r": -45.063,
-      "count": 146
+      "net_r": -45.886,
+      "count": 151
     },
     "unknown": {
       "wins": 0,
@@ -3449,5 +3570,5 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-02 17:11"
+  "updated_at": "2026-12-02 20:53"
 }

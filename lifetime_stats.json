@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 103,
-  "losses": 217,
+  "wins": 105,
+  "losses": 224,
   "breakevens": 0,
-  "net_r": -75.116,
+  "net_r": -78.277,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -3524,6 +3524,105 @@
       "r": 2.034,
       "book": "watch",
       "ts": 1796234001275
+    },
+    "NILUSDT|SHORT|1796134127032": {
+      "sym": "NILUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_TRAIL",
+      "res": "W",
+      "r": 2.16,
+      "book": "watch",
+      "ts": 1796248762193
+    },
+    "PUMPUSDT|LONG|1796134127032": {
+      "sym": "PUMPUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.045,
+      "book": "watch",
+      "ts": 1796248762193
+    },
+    "DASHUSDT|LONG|1796162285914": {
+      "sym": "DASHUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.032,
+      "book": "watch",
+      "ts": 1796248762193
+    },
+    "ADAUSDT|LONG|1796162285914": {
+      "sym": "ADAUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.05,
+      "book": "watch",
+      "ts": 1796248762193
+    },
+    "NEARUSDT|SHORT|1796176887806": {
+      "sym": "NEARUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.039,
+      "book": "watch",
+      "ts": 1796248762193
+    },
+    "VVVUSDT|LONG|1796176887806": {
+      "sym": "VVVUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.033,
+      "book": "watch",
+      "ts": 1796248762193
+    },
+    "NEARUSDT|LONG|1796207463897": {
+      "sym": "NEARUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_TRAIL",
+      "res": "W",
+      "r": 1.966,
+      "book": "watch",
+      "ts": 1796248762193
+    },
+    "YBUSDT|LONG|1796220690650": {
+      "sym": "YBUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.03,
+      "book": "watch",
+      "ts": 1796248762193
+    },
+    "TRBUSDT|LONG|1796220690650": {
+      "sym": "TRBUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.058,
+      "book": "watch",
+      "ts": 1796248762193
     }
   },
   "exec": {
@@ -3534,11 +3633,11 @@
     "count": 11
   },
   "watch": {
-    "wins": 100,
-    "losses": 209,
+    "wins": 102,
+    "losses": 216,
     "breakevens": 0,
-    "net_r": -73.474,
-    "count": 309
+    "net_r": -76.635,
+    "count": 318
   },
   "by_grade": {
     "A": {
@@ -3549,18 +3648,18 @@
       "count": 36
     },
     "B": {
-      "wins": 42,
-      "losses": 91,
+      "wins": 43,
+      "losses": 93,
       "breakevens": 0,
-      "net_r": -28.612,
-      "count": 133
+      "net_r": -28.715,
+      "count": 136
     },
     "C": {
-      "wins": 47,
-      "losses": 104,
+      "wins": 48,
+      "losses": 109,
       "breakevens": 0,
-      "net_r": -45.886,
-      "count": 151
+      "net_r": -48.944,
+      "count": 157
     },
     "unknown": {
       "wins": 0,
@@ -3570,5 +3669,5 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-02 20:53"
+  "updated_at": "2026-12-03 00:59"
 }

@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 106,
-  "losses": 235,
+  "wins": 107,
+  "losses": 237,
   "breakevens": 0,
-  "net_r": -88.068,
+  "net_r": -88.108,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -3755,6 +3755,39 @@
       "r": -1.034,
       "book": "watch",
       "ts": 1796261954765
+    },
+    "JUPUSDT|SHORT|1796176887806": {
+      "sym": "JUPUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_TRAIL",
+      "res": "W",
+      "r": 2.043,
+      "book": "watch",
+      "ts": 1796264336217
+    },
+    "CTUSDT|SHORT|1796233997028": {
+      "sym": "CTUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.032,
+      "book": "watch",
+      "ts": 1796264336217
+    },
+    "JSTUSDT|LONG|1796248758217": {
+      "sym": "JSTUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.051,
+      "book": "watch",
+      "ts": 1796264336217
     }
   },
   "exec": {
@@ -3765,11 +3798,11 @@
     "count": 11
   },
   "watch": {
-    "wins": 103,
-    "losses": 227,
+    "wins": 104,
+    "losses": 229,
     "breakevens": 0,
-    "net_r": -86.426,
-    "count": 330
+    "net_r": -86.466,
+    "count": 333
   },
   "by_grade": {
     "A": {
@@ -3780,18 +3813,18 @@
       "count": 36
     },
     "B": {
-      "wins": 43,
-      "losses": 97,
+      "wins": 44,
+      "losses": 98,
       "breakevens": 0,
-      "net_r": -32.955,
-      "count": 140
+      "net_r": -31.963,
+      "count": 142
     },
     "C": {
       "wins": 49,
-      "losses": 116,
+      "losses": 117,
       "breakevens": 0,
-      "net_r": -54.495,
-      "count": 165
+      "net_r": -55.527,
+      "count": 166
     },
     "unknown": {
       "wins": 0,
@@ -3801,5 +3834,5 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-03 04:39"
+  "updated_at": "2026-12-03 05:18"
 }

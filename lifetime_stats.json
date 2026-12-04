@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 197,
-  "losses": 338,
+  "wins": 198,
+  "losses": 339,
   "breakevens": 0,
-  "net_r": 2.944,
+  "net_r": 2.969,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -6424,6 +6424,30 @@
       "approved_at_signal": false,
       "book": "watch",
       "ts": 1796403613627
+    },
+    "OPUSDT|LONG|1796350536876": {
+      "sym": "OPUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.024,
+      "approved_at_signal": false,
+      "book": "watch",
+      "ts": 1796406117338
+    },
+    "DODOXUSDT|LONG|1796390668621": {
+      "sym": "DODOXUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_BE",
+      "res": "W",
+      "r": 1.049,
+      "approved_at_signal": false,
+      "book": "watch",
+      "ts": 1796406117338
     }
   },
   "exec": {
@@ -6434,11 +6458,11 @@
     "count": 10
   },
   "watch": {
-    "wins": 65,
-    "losses": 127,
+    "wins": 66,
+    "losses": 128,
     "breakevens": 0,
-    "net_r": 6.133,
-    "count": 192
+    "net_r": 6.158,
+    "count": 194
   },
   "by_grade": {
     "A": {
@@ -6456,11 +6480,11 @@
       "count": 216
     },
     "C": {
-      "wins": 94,
-      "losses": 172,
+      "wins": 95,
+      "losses": 173,
       "breakevens": 0,
-      "net_r": -13.714,
-      "count": 266
+      "net_r": -13.689,
+      "count": 268
     },
     "unknown": {
       "wins": 0,
@@ -6470,7 +6494,7 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-04 20:00",
+  "updated_at": "2026-12-04 20:41",
   "legacy_unverified": {
     "wins": 128,
     "losses": 205,

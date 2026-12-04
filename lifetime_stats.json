@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
   "wins": 183,
-  "losses": 310,
+  "losses": 312,
   "breakevens": 0,
-  "net_r": -2.524,
+  "net_r": -4.575,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -5920,6 +5920,30 @@
       "approved_at_signal": false,
       "book": "watch",
       "ts": 1796338835011
+    },
+    "RAREUSDT|SHORT|1796307256700": {
+      "sym": "RAREUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.03,
+      "approved_at_signal": false,
+      "book": "watch",
+      "ts": 1796348719800
+    },
+    "BREVUSDT|SHORT|1796335048225": {
+      "sym": "BREVUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.021,
+      "approved_at_signal": false,
+      "book": "watch",
+      "ts": 1796348719800
     }
   },
   "exec": {
@@ -5931,10 +5955,10 @@
   },
   "watch": {
     "wins": 53,
-    "losses": 100,
+    "losses": 102,
     "breakevens": 0,
-    "net_r": 5.466,
-    "count": 153
+    "net_r": 3.415,
+    "count": 155
   },
   "by_grade": {
     "A": {
@@ -5946,17 +5970,17 @@
     },
     "B": {
       "wins": 72,
-      "losses": 122,
+      "losses": 123,
       "breakevens": 0,
-      "net_r": 2.148,
-      "count": 194
+      "net_r": 1.118,
+      "count": 195
     },
     "C": {
       "wins": 91,
-      "losses": 158,
+      "losses": 159,
       "breakevens": 0,
-      "net_r": -6.489,
-      "count": 249
+      "net_r": -7.51,
+      "count": 250
     },
     "unknown": {
       "wins": 0,
@@ -5966,7 +5990,7 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-04 02:00",
+  "updated_at": "2026-12-04 04:45",
   "legacy_unverified": {
     "wins": 128,
     "losses": 205,

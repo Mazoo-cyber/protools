@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 289,
-  "losses": 349,
+  "wins": 291,
+  "losses": 351,
   "breakevens": 0,
-  "net_r": 233.595,
+  "net_r": 235.347,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -7797,6 +7797,70 @@
       },
       "book": "watch",
       "ts": 1796425891579
+    },
+    "MORPHOUSDT|SHORT|1796375171033": {
+      "sym": "MORPHOUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_TRAIL",
+      "res": "W",
+      "r": 1.93,
+      "approved_at_signal": false,
+      "context_at_signal": null,
+      "book": "watch",
+      "ts": 1796431422999
+    },
+    "NEARUSDT|SHORT|1796406113588": {
+      "sym": "NEARUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_TRAIL",
+      "res": "W",
+      "r": 1.867,
+      "approved_at_signal": false,
+      "context_at_signal": null,
+      "book": "watch",
+      "ts": 1796431422999
+    },
+    "AINUSDT|SHORT|1796425888855": {
+      "sym": "AINUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.02,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1796425863184,
+        "btc_regime": "هابط",
+        "sentiment_value": 2,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1796431422999
+    },
+    "BIGTIMEUSDT|SHORT|1796425888855": {
+      "sym": "BIGTIMEUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "C",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.025,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1796425863184,
+        "btc_regime": "هابط",
+        "sentiment_value": 2,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1796431422999
     }
   },
   "exec": {
@@ -7807,11 +7871,11 @@
     "count": 12
   },
   "watch": {
-    "wins": 155,
-    "losses": 138,
+    "wins": 157,
+    "losses": 140,
     "breakevens": 0,
-    "net_r": 231.648,
-    "count": 293
+    "net_r": 233.4,
+    "count": 297
   },
   "by_grade": {
     "A": {
@@ -7823,17 +7887,17 @@
     },
     "B": {
       "wins": 111,
-      "losses": 136,
+      "losses": 137,
       "breakevens": 0,
-      "net_r": 87.44,
-      "count": 247
+      "net_r": 86.42,
+      "count": 248
     },
     "C": {
-      "wins": 137,
-      "losses": 182,
+      "wins": 139,
+      "losses": 183,
       "breakevens": 0,
-      "net_r": 87.664,
-      "count": 319
+      "net_r": 90.436,
+      "count": 322
     },
     "unknown": {
       "wins": 0,
@@ -7843,7 +7907,7 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-05 02:11",
+  "updated_at": "2026-12-05 03:43",
   "legacy_unverified": {
     "wins": 128,
     "losses": 205,

@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 292,
+  "wins": 293,
   "losses": 352,
   "breakevens": 0,
-  "net_r": 237.622,
+  "net_r": 240.311,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -7893,6 +7893,19 @@
       },
       "book": "watch",
       "ts": 1796433785802
+    },
+    "LISTAUSDT|SHORT|1796264331593": {
+      "sym": "LISTAUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_TRAIL",
+      "res": "W",
+      "r": 2.689,
+      "approved_at_signal": false,
+      "context_at_signal": null,
+      "book": "watch",
+      "ts": 1796460614374
     }
   },
   "exec": {
@@ -7903,11 +7916,11 @@
     "count": 12
   },
   "watch": {
-    "wins": 158,
+    "wins": 159,
     "losses": 141,
     "breakevens": 0,
-    "net_r": 235.675,
-    "count": 299
+    "net_r": 238.364,
+    "count": 300
   },
   "by_grade": {
     "A": {
@@ -7925,11 +7938,11 @@
       "count": 248
     },
     "C": {
-      "wins": 140,
+      "wins": 141,
       "losses": 184,
       "breakevens": 0,
-      "net_r": 92.711,
-      "count": 324
+      "net_r": 95.4,
+      "count": 325
     },
     "unknown": {
       "wins": 0,
@@ -7939,7 +7952,7 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-05 04:23",
+  "updated_at": "2026-12-05 11:50",
   "legacy_unverified": {
     "wins": 128,
     "losses": 205,

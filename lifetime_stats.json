@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 291,
-  "losses": 351,
+  "wins": 292,
+  "losses": 352,
   "breakevens": 0,
-  "net_r": 235.347,
+  "net_r": 237.622,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -7861,6 +7861,38 @@
       },
       "book": "watch",
       "ts": 1796431422999
+    },
+    "FFUSDT|SHORT|1796390668621": {
+      "sym": "FFUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_TP3",
+      "res": "W",
+      "r": 3.301,
+      "approved_at_signal": false,
+      "context_at_signal": null,
+      "book": "watch",
+      "ts": 1796433785802
+    },
+    "ACTUSDT|SHORT|1796425888855": {
+      "sym": "ACTUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.026,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1796425863184,
+        "btc_regime": "هابط",
+        "sentiment_value": 2,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1796433785802
     }
   },
   "exec": {
@@ -7871,11 +7903,11 @@
     "count": 12
   },
   "watch": {
-    "wins": 157,
-    "losses": 140,
+    "wins": 158,
+    "losses": 141,
     "breakevens": 0,
-    "net_r": 233.4,
-    "count": 297
+    "net_r": 235.675,
+    "count": 299
   },
   "by_grade": {
     "A": {
@@ -7893,11 +7925,11 @@
       "count": 248
     },
     "C": {
-      "wins": 139,
-      "losses": 183,
+      "wins": 140,
+      "losses": 184,
       "breakevens": 0,
-      "net_r": 90.436,
-      "count": 322
+      "net_r": 92.711,
+      "count": 324
     },
     "unknown": {
       "wins": 0,
@@ -7907,7 +7939,7 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-05 03:43",
+  "updated_at": "2026-12-05 04:23",
   "legacy_unverified": {
     "wins": 128,
     "losses": 205,

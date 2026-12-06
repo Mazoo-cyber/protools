@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 301,
+  "wins": 302,
   "losses": 385,
   "breakevens": 0,
-  "net_r": 223.185,
+  "net_r": 224.059,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -8679,6 +8679,25 @@
       },
       "book": "watch",
       "ts": 1796516869296
+    },
+    "KITEUSDT|SHORT|1796460610955": {
+      "sym": "KITEUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_BE",
+      "res": "W",
+      "r": 0.874,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1796460584249,
+        "btc_regime": "هابط",
+        "sentiment_value": 2,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1796519318080
     }
   },
   "exec": {
@@ -8689,11 +8708,11 @@
     "count": 13
   },
   "watch": {
-    "wins": 166,
+    "wins": 167,
     "losses": 174,
     "breakevens": 0,
-    "net_r": 219.127,
-    "count": 340
+    "net_r": 220.001,
+    "count": 341
   },
   "by_grade": {
     "A": {
@@ -8704,11 +8723,11 @@
       "count": 75
     },
     "B": {
-      "wins": 116,
+      "wins": 117,
       "losses": 156,
       "breakevens": 0,
-      "net_r": 78.244,
-      "count": 272
+      "net_r": 79.118,
+      "count": 273
     },
     "C": {
       "wins": 143,
@@ -8725,7 +8744,7 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-06 03:27",
+  "updated_at": "2026-12-06 04:08",
   "legacy_unverified": {
     "wins": 128,
     "losses": 205,

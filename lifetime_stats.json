@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
   "wins": 313,
-  "losses": 421,
+  "losses": 422,
   "breakevens": 0,
-  "net_r": 200.458,
+  "net_r": 199.343,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -9585,6 +9585,25 @@
       },
       "book": "watch",
       "ts": 1796603340589
+    },
+    "XAUTUSDT|SHORT|1796460610955": {
+      "sym": "XAUTUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.115,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1796460584249,
+        "btc_regime": "هابط",
+        "sentiment_value": 2,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1796605860902
     }
   },
   "exec": {
@@ -9596,10 +9615,10 @@
   },
   "watch": {
     "wins": 176,
-    "losses": 210,
+    "losses": 211,
     "breakevens": 0,
-    "net_r": 194.033,
-    "count": 386
+    "net_r": 192.918,
+    "count": 387
   },
   "by_grade": {
     "A": {
@@ -9618,10 +9637,10 @@
     },
     "C": {
       "wins": 145,
-      "losses": 213,
+      "losses": 214,
       "breakevens": 0,
-      "net_r": 72.141,
-      "count": 358
+      "net_r": 71.026,
+      "count": 359
     },
     "unknown": {
       "wins": 0,
@@ -9631,7 +9650,7 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-07 03:29",
+  "updated_at": "2026-12-07 04:11",
   "legacy_unverified": {
     "wins": 128,
     "losses": 205,

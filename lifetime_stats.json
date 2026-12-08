@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
   "wins": 322,
-  "losses": 469,
+  "losses": 470,
   "breakevens": 0,
-  "net_r": 162.977,
+  "net_r": 161.87,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -10662,6 +10662,25 @@
       },
       "book": "watch",
       "ts": 1796738279699
+    },
+    "PAXGUSDT|SHORT|1796736136447": {
+      "sym": "PAXGUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.107,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1796736115214,
+        "btc_regime": "مختلط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1796742498028
     }
   },
   "exec": {
@@ -10673,10 +10692,10 @@
   },
   "watch": {
     "wins": 185,
-    "losses": 255,
+    "losses": 256,
     "breakevens": 0,
-    "net_r": 159.66,
-    "count": 440
+    "net_r": 158.553,
+    "count": 441
   },
   "by_grade": {
     "A": {
@@ -10695,10 +10714,10 @@
     },
     "C": {
       "wins": 153,
-      "losses": 244,
+      "losses": 245,
       "breakevens": 0,
-      "net_r": 52.221,
-      "count": 397
+      "net_r": 51.114,
+      "count": 398
     },
     "unknown": {
       "wins": 0,
@@ -10708,7 +10727,7 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-08 16:57",
+  "updated_at": "2026-12-08 18:08",
   "legacy_unverified": {
     "wins": 128,
     "losses": 205,

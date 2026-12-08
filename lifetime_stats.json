@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
   "wins": 322,
-  "losses": 468,
+  "losses": 469,
   "breakevens": 0,
-  "net_r": 164.001,
+  "net_r": 162.977,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -10643,6 +10643,25 @@
       },
       "book": "watch",
       "ts": 1796736139979
+    },
+    "SAPIENUSDT|SHORT|1796736136447": {
+      "sym": "SAPIENUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.024,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1796736115214,
+        "btc_regime": "مختلط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1796738279699
     }
   },
   "exec": {
@@ -10654,10 +10673,10 @@
   },
   "watch": {
     "wins": 185,
-    "losses": 254,
+    "losses": 255,
     "breakevens": 0,
-    "net_r": 160.684,
-    "count": 439
+    "net_r": 159.66,
+    "count": 440
   },
   "by_grade": {
     "A": {
@@ -10676,10 +10695,10 @@
     },
     "C": {
       "wins": 153,
-      "losses": 243,
+      "losses": 244,
       "breakevens": 0,
-      "net_r": 53.245,
-      "count": 396
+      "net_r": 52.221,
+      "count": 397
     },
     "unknown": {
       "wins": 0,
@@ -10689,7 +10708,7 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-08 16:22",
+  "updated_at": "2026-12-08 16:57",
   "legacy_unverified": {
     "wins": 128,
     "losses": 205,

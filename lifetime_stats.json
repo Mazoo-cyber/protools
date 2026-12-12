@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
   "wins": 400,
-  "losses": 612,
+  "losses": 613,
   "breakevens": 0,
-  "net_r": 139.391,
+  "net_r": 138.369,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -14861,6 +14861,25 @@
       },
       "book": "exec",
       "ts": 1797062969265
+    },
+    "PHAROSUSDT|LONG|1797062965254": {
+      "sym": "PHAROSUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.022,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797062940333,
+        "btc_regime": "مختلط",
+        "sentiment_value": 5,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1797071418564
     }
   },
   "exec": {
@@ -14872,10 +14891,10 @@
   },
   "watch": {
     "wins": 263,
-    "losses": 393,
+    "losses": 394,
     "breakevens": 0,
-    "net_r": 141.219,
-    "count": 656
+    "net_r": 140.197,
+    "count": 657
   },
   "by_grade": {
     "A": {
@@ -14887,10 +14906,10 @@
     },
     "B": {
       "wins": 150,
-      "losses": 244,
+      "losses": 245,
       "breakevens": 0,
-      "net_r": 39.114,
-      "count": 394
+      "net_r": 38.092,
+      "count": 395
     },
     "C": {
       "wins": 200,
@@ -14907,7 +14926,7 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-12 11:09",
+  "updated_at": "2026-12-12 13:30",
   "legacy_unverified": {
     "wins": 128,
     "losses": 205,

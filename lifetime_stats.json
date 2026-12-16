@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 505,
-  "losses": 786,
+  "wins": 510,
+  "losses": 792,
   "breakevens": 0,
-  "net_r": 152.439,
+  "net_r": 158.188,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -20162,6 +20162,215 @@
       },
       "book": "watch",
       "ts": 1797412260666
+    },
+    "UNIUSDT|SHORT|1797150670128": {
+      "sym": "UNIUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_EXPIRY",
+      "res": "W",
+      "r": 1.907,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797150649995,
+        "btc_regime": "مختلط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1797421249286
+    },
+    "XLMUSDT|SHORT|1797167519119": {
+      "sym": "XLMUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_TP3",
+      "res": "W",
+      "r": 2.546,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797167493848,
+        "btc_regime": "هابط",
+        "sentiment_value": 5,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1797421249286
+    },
+    "1000FLOKIUSDT|SHORT|1797219817980": {
+      "sym": "1000FLOKIUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_BE",
+      "res": "W",
+      "r": 0.817,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797219790576,
+        "btc_regime": "هابط",
+        "sentiment_value": 6,
+        "news_status": "available",
+        "news_sample_count": 2
+      },
+      "book": "watch",
+      "ts": 1797421249286
+    },
+    "MMTUSDT|SHORT|1797328789714": {
+      "sym": "MMTUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.024,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797328764664,
+        "btc_regime": "هابط",
+        "sentiment_value": 5,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1797421249286
+    },
+    "JELLYJELLYUSDT|LONG|1797362748619": {
+      "sym": "JELLYJELLYUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_TP3",
+      "res": "W",
+      "r": 3.466,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797362723757,
+        "btc_regime": "هابط",
+        "sentiment_value": 5,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1797421249286
+    },
+    "CHILLGUYUSDT|SHORT|1797362748619": {
+      "sym": "CHILLGUYUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "B",
+      "trade_status": "CLOSED_TP3",
+      "res": "W",
+      "r": 3.24,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797362723757,
+        "btc_regime": "هابط",
+        "sentiment_value": 5,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1797421249286
+    },
+    "DODOXUSDT|LONG|1797392307046": {
+      "sym": "DODOXUSDT",
+      "side": "LONG",
+      "grade": "A",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.042,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797392286387,
+        "btc_regime": "هابط",
+        "sentiment_value": 5,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1797421249286
+    },
+    "VVVUSDT|SHORT|1797392307046": {
+      "sym": "VVVUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.046,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797392286387,
+        "btc_regime": "هابط",
+        "sentiment_value": 5,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1797421249286
+    },
+    "ENAUSDT|SHORT|1797400407607": {
+      "sym": "ENAUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.042,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797400376319,
+        "btc_regime": "هابط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1797421249286
+    },
+    "PREDICTUSDT|SHORT|1797406820366": {
+      "sym": "PREDICTUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.024,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797406794862,
+        "btc_regime": "هابط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1797421249286
+    },
+    "PROMUSDT|SHORT|1797412257161": {
+      "sym": "PROMUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.049,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797412236268,
+        "btc_regime": "هابط",
+        "sentiment_value": 4,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1797421249286
     }
   },
   "exec": {
@@ -20172,33 +20381,33 @@
     "count": 31
   },
   "watch": {
-    "wins": 365,
-    "losses": 562,
+    "wins": 370,
+    "losses": 568,
     "breakevens": 0,
-    "net_r": 153.616,
-    "count": 927
+    "net_r": 159.365,
+    "count": 938
   },
   "by_grade": {
     "A": {
       "wins": 64,
-      "losses": 70,
+      "losses": 71,
       "breakevens": 0,
-      "net_r": 52.075,
-      "count": 134
+      "net_r": 51.033,
+      "count": 135
     },
     "B": {
-      "wins": 185,
-      "losses": 314,
+      "wins": 187,
+      "losses": 315,
       "breakevens": 0,
-      "net_r": 30.642,
-      "count": 499
+      "net_r": 36.324,
+      "count": 502
     },
     "C": {
-      "wins": 256,
-      "losses": 402,
+      "wins": 259,
+      "losses": 406,
       "breakevens": 0,
-      "net_r": 69.722,
-      "count": 658
+      "net_r": 70.831,
+      "count": 665
     },
     "unknown": {
       "wins": 0,
@@ -20208,7 +20417,7 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-16 12:11",
+  "updated_at": "2026-12-16 14:40",
   "legacy_unverified": {
     "wins": 128,
     "losses": 205,

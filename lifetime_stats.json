@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 587,
-  "losses": 989,
+  "wins": 590,
+  "losses": 992,
   "breakevens": 0,
-  "net_r": 86.895,
+  "net_r": 86.717,
   "counted": {
     "VVVUSDT|LONG|1795817175462": {
       "sym": "VVVUSDT",
@@ -25577,6 +25577,120 @@
       },
       "book": "watch",
       "ts": 1797699379509
+    },
+    "BULLAUSDT|SHORT|1797446966471": {
+      "sym": "BULLAUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_EXPIRY",
+      "res": "W",
+      "r": 0.365,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797446932787,
+        "btc_regime": "هابط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1797709402172
+    },
+    "LINKUSDT|LONG|1797615614734": {
+      "sym": "LINKUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_TRAIL",
+      "res": "W",
+      "r": 1.725,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797615590814,
+        "btc_regime": "مختلط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1797709402172
+    },
+    "STRKUSDT|LONG|1797656171671": {
+      "sym": "STRKUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "B",
+      "trade_status": "CLOSED_BE",
+      "res": "W",
+      "r": 0.89,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797656148424,
+        "btc_regime": "مختلط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1797709402172
+    },
+    "QNTUSDT|LONG|1797656171671": {
+      "sym": "QNTUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.054,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797656148424,
+        "btc_regime": "مختلط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1797709402172
+    },
+    "ADAUSDT|LONG|1797688802499": {
+      "sym": "ADAUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.063,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797688780174,
+        "btc_regime": "مختلط",
+        "sentiment_value": 8,
+        "news_status": "available",
+        "news_sample_count": 4
+      },
+      "book": "watch",
+      "ts": 1797709402172
+    },
+    "JUPUSDT|LONG|1797688802499": {
+      "sym": "JUPUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.041,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797688780174,
+        "btc_regime": "مختلط",
+        "sentiment_value": 8,
+        "news_status": "available",
+        "news_sample_count": 4
+      },
+      "book": "watch",
+      "ts": 1797709402172
     }
   },
   "exec": {
@@ -25587,11 +25701,11 @@
     "count": 43
   },
   "watch": {
-    "wins": 444,
-    "losses": 756,
+    "wins": 447,
+    "losses": 759,
     "breakevens": 0,
-    "net_r": 92.858,
-    "count": 1200
+    "net_r": 92.68,
+    "count": 1206
   },
   "by_grade": {
     "A": {
@@ -25602,18 +25716,18 @@
       "count": 170
     },
     "B": {
-      "wins": 219,
-      "losses": 374,
+      "wins": 221,
+      "losses": 375,
       "breakevens": 0,
-      "net_r": 36.072,
-      "count": 593
+      "net_r": 36.264,
+      "count": 596
     },
     "C": {
-      "wins": 298,
-      "losses": 515,
+      "wins": 299,
+      "losses": 517,
       "breakevens": 0,
-      "net_r": 18.142,
-      "count": 813
+      "net_r": 17.772,
+      "count": 816
     },
     "unknown": {
       "wins": 0,
@@ -25623,7 +25737,7 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-19 19:56",
+  "updated_at": "2026-12-19 22:43",
   "legacy_unverified": {
     "wins": 128,
     "losses": 205,

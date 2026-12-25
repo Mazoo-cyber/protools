@@ -1,46 +1,10 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 705,
-  "losses": 1294,
+  "wins": 704,
+  "losses": 1295,
   "breakevens": 1,
-  "net_r": -24.926,
+  "net_r": -28.91,
   "counted": {
-    "TAOUSDT|LONG|1795914389285": {
-      "sym": "TAOUSDT",
-      "side": "LONG",
-      "grade": "C",
-      "reach": "A",
-      "trade_status": "CLOSED_STOP",
-      "res": "L",
-      "r": -1.059,
-      "book": "legacy",
-      "ts": 1795942192104,
-      "approved_at_signal": null
-    },
-    "PENGUUSDT|SHORT|1795817175462": {
-      "sym": "PENGUUSDT",
-      "side": "SHORT",
-      "grade": "C",
-      "reach": "A",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 2.687,
-      "book": "legacy",
-      "ts": 1795957214743,
-      "approved_at_signal": null
-    },
-    "PENDLEUSDT|SHORT|1795855844139": {
-      "sym": "PENDLEUSDT",
-      "side": "SHORT",
-      "grade": "B",
-      "reach": "A",
-      "trade_status": "CLOSED_TRAIL",
-      "res": "W",
-      "r": 1.792,
-      "book": "legacy",
-      "ts": 1795957214743,
-      "approved_at_signal": null
-    },
     "LDOUSDT|SHORT|1795899076323": {
       "sym": "LDOUSDT",
       "side": "SHORT",
@@ -33948,6 +33912,63 @@
       },
       "book": "watch",
       "ts": 1798233292432
+    },
+    "ALGOUSDT|LONG|1797974564439": {
+      "sym": "ALGOUSDT",
+      "side": "LONG",
+      "grade": "A",
+      "reach": "A",
+      "trade_status": "CLOSED_EXPIRY",
+      "res": "W",
+      "r": 1.524,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1797974544914,
+        "btc_regime": "هابط",
+        "sentiment_value": 8,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798242830249
+    },
+    "TAOUSDT|SHORT|1798177516555": {
+      "sym": "TAOUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.037,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798177489576,
+        "btc_regime": "مختلط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798242830249
+    },
+    "ICPUSDT|SHORT|1798213060518": {
+      "sym": "ICPUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.051,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798213038367,
+        "btc_regime": "مختلط",
+        "sentiment_value": 12,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798242830249
     }
   },
   "exec": {
@@ -33958,32 +33979,32 @@
     "count": 62
   },
   "watch": {
-    "wins": 573,
-    "losses": 1076,
+    "wins": 574,
+    "losses": 1078,
     "breakevens": 1,
-    "net_r": -13.582,
-    "count": 1650
+    "net_r": -14.146,
+    "count": 1653
   },
   "by_grade": {
     "A": {
-      "wins": 75,
+      "wins": 76,
       "losses": 129,
       "breakevens": 0,
-      "net_r": 10.644,
-      "count": 204
+      "net_r": 12.168,
+      "count": 205
     },
     "B": {
-      "wins": 258,
+      "wins": 257,
       "losses": 466,
       "breakevens": 0,
-      "net_r": -0.771,
-      "count": 724
+      "net_r": -2.563,
+      "count": 723
     },
     "C": {
-      "wins": 372,
-      "losses": 699,
+      "wins": 371,
+      "losses": 700,
       "breakevens": 1,
-      "net_r": -34.799,
+      "net_r": -38.515,
       "count": 1072
     },
     "unknown": {
@@ -33994,13 +34015,13 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-26 00:14",
+  "updated_at": "2026-12-26 02:53",
   "legacy_unverified": {
-    "wins": 113,
-    "losses": 175,
+    "wins": 111,
+    "losses": 174,
     "breakevens": 0,
-    "net_r": -2.528,
-    "count": 288
+    "net_r": -5.948,
+    "count": 285
   },
   "exec_by_grade": {
     "A": {

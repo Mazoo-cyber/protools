@@ -1,46 +1,10 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 701,
-  "losses": 1298,
+  "wins": 700,
+  "losses": 1299,
   "breakevens": 1,
-  "net_r": -27.721,
+  "net_r": -29.952,
   "counted": {
-    "UNIUSDT|LONG|1795985596558": {
-      "sym": "UNIUSDT",
-      "side": "LONG",
-      "grade": "C",
-      "reach": "B",
-      "trade_status": "CLOSED_STOP",
-      "res": "L",
-      "r": -1.039,
-      "book": "legacy",
-      "ts": 1795998632427,
-      "approved_at_signal": null
-    },
-    "WLDUSDT|SHORT|1795970779337": {
-      "sym": "WLDUSDT",
-      "side": "SHORT",
-      "grade": "B",
-      "reach": "A",
-      "trade_status": "CLOSED_BE",
-      "res": "W",
-      "r": 0.753,
-      "book": "legacy",
-      "ts": 1796001264869,
-      "approved_at_signal": null
-    },
-    "QNTUSDT|SHORT|1795817175462": {
-      "sym": "QNTUSDT",
-      "side": "SHORT",
-      "grade": "A",
-      "reach": "A",
-      "trade_status": "CLOSED_TRAIL",
-      "res": "W",
-      "r": 1.801,
-      "book": "legacy",
-      "ts": 1796031016007,
-      "approved_at_signal": null
-    },
     "HYPEUSDT|SHORT|1795828330146": {
       "sym": "HYPEUSDT",
       "side": "SHORT",
@@ -34396,6 +34360,63 @@
       },
       "book": "watch",
       "ts": 1798339971743
+    },
+    "AAVEUSDT|LONG|1798071164240": {
+      "sym": "AAVEUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_EXPIRY",
+      "res": "W",
+      "r": 1.348,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798071146127,
+        "btc_regime": "مختلط",
+        "sentiment_value": 9,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798349393169
+    },
+    "ATUSDT|SHORT|1798296594325": {
+      "sym": "ATUSDT",
+      "side": "SHORT",
+      "grade": "C",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.029,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798296567281,
+        "btc_regime": "مختلط",
+        "sentiment_value": 12,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798349393169
+    },
+    "MMTUSDT|LONG|1798306670785": {
+      "sym": "MMTUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.035,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798306649337,
+        "btc_regime": "مختلط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798349393169
     }
   },
   "exec": {
@@ -34406,33 +34427,33 @@
     "count": 62
   },
   "watch": {
-    "wins": 595,
-    "losses": 1118,
+    "wins": 596,
+    "losses": 1120,
     "breakevens": 1,
-    "net_r": -21.118,
-    "count": 1714
+    "net_r": -21.834,
+    "count": 1717
   },
   "by_grade": {
     "A": {
-      "wins": 71,
+      "wins": 70,
       "losses": 124,
       "breakevens": 0,
-      "net_r": 12.737,
-      "count": 195
+      "net_r": 10.936,
+      "count": 194
     },
     "B": {
-      "wins": 254,
+      "wins": 253,
       "losses": 458,
       "breakevens": 0,
-      "net_r": -0.975,
-      "count": 712
+      "net_r": -1.728,
+      "count": 711
     },
     "C": {
-      "wins": 376,
-      "losses": 716,
+      "wins": 377,
+      "losses": 717,
       "breakevens": 1,
-      "net_r": -39.483,
-      "count": 1093
+      "net_r": -39.16,
+      "count": 1095
     },
     "unknown": {
       "wins": 0,
@@ -34442,13 +34463,13 @@
       "count": 0
     }
   },
-  "updated_at": "2026-12-27 05:52",
+  "updated_at": "2026-12-27 08:29",
   "legacy_unverified": {
-    "wins": 87,
-    "losses": 137,
+    "wins": 85,
+    "losses": 136,
     "breakevens": 0,
-    "net_r": 2.213,
-    "count": 224
+    "net_r": 0.698,
+    "count": 221
   },
   "exec_by_grade": {
     "A": {

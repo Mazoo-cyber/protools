@@ -1,244 +1,10 @@
 {
   "started_at": "2026-11-28 01:04",
-  "wins": 652,
-  "losses": 1346,
+  "wins": 640,
+  "losses": 1358,
   "breakevens": 2,
-  "net_r": -231.635,
+  "net_r": -282.63,
   "counted": {
-    "INJUSDT|LONG|1796320719183": {
-      "sym": "INJUSDT",
-      "side": "LONG",
-      "grade": "C",
-      "reach": "A",
-      "trade_status": "CLOSED_STOP",
-      "res": "L",
-      "r": -1.021,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "JSTUSDT|LONG|1796320719183": {
-      "sym": "JSTUSDT",
-      "side": "LONG",
-      "grade": "C",
-      "reach": "B",
-      "trade_status": "CLOSED_STOP",
-      "res": "L",
-      "r": -1.024,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "FARTCOINUSDT|SHORT|1796320719183": {
-      "sym": "FARTCOINUSDT",
-      "side": "SHORT",
-      "grade": "C",
-      "reach": "A",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 2.544,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "FETUSDT|SHORT|1796320719183": {
-      "sym": "FETUSDT",
-      "side": "SHORT",
-      "grade": "C",
-      "reach": "B",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 2.546,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "AVAXUSDT|SHORT|1796320719183": {
-      "sym": "AVAXUSDT",
-      "side": "SHORT",
-      "grade": "C",
-      "reach": "A",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 2.933,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "1000BONKUSDT|SHORT|1796320719183": {
-      "sym": "1000BONKUSDT",
-      "side": "SHORT",
-      "grade": "C",
-      "reach": "B",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 2.336,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "PONSUSDT|SHORT|1796335048225": {
-      "sym": "PONSUSDT",
-      "side": "SHORT",
-      "grade": "A",
-      "reach": "A",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 3.905,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "BERAUSDT|SHORT|1796335048225": {
-      "sym": "BERAUSDT",
-      "side": "SHORT",
-      "grade": "A",
-      "reach": "A",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 2.801,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "DOGEUSDT|SHORT|1796335048225": {
-      "sym": "DOGEUSDT",
-      "side": "SHORT",
-      "grade": "A",
-      "reach": "A",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 2.439,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "DASHUSDT|SHORT|1796335048225": {
-      "sym": "DASHUSDT",
-      "side": "SHORT",
-      "grade": "B",
-      "reach": "A",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 2.824,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "PENDLEUSDT|SHORT|1796335048225": {
-      "sym": "PENDLEUSDT",
-      "side": "SHORT",
-      "grade": "B",
-      "reach": "A",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 2.611,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "XPLUSDT|SHORT|1796335048225": {
-      "sym": "XPLUSDT",
-      "side": "SHORT",
-      "grade": "C",
-      "reach": "A",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 2.54,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "HANAUSDT|SHORT|1796335048225": {
-      "sym": "HANAUSDT",
-      "side": "SHORT",
-      "grade": "C",
-      "reach": "A",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 3.26,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "AXSUSDT|SHORT|1796335048225": {
-      "sym": "AXSUSDT",
-      "side": "SHORT",
-      "grade": "C",
-      "reach": "A",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 2.556,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "BLURUSDT|SHORT|1796338829407": {
-      "sym": "BLURUSDT",
-      "side": "SHORT",
-      "grade": "B",
-      "reach": "A",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 2.618,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "IOTAUSDT|SHORT|1796338829407": {
-      "sym": "IOTAUSDT",
-      "side": "SHORT",
-      "grade": "C",
-      "reach": "A",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 2.62,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "OPGUSDT|SHORT|1796338829407": {
-      "sym": "OPGUSDT",
-      "side": "SHORT",
-      "grade": "C",
-      "reach": "A",
-      "trade_status": "CLOSED_TP3",
-      "res": "W",
-      "r": 2.392,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
-    "SOLUSDT|SHORT|1796350536876": {
-      "sym": "SOLUSDT",
-      "side": "SHORT",
-      "grade": "B",
-      "reach": "A",
-      "trade_status": "CLOSED_TRAIL",
-      "res": "W",
-      "r": 2.334,
-      "approved_at_signal": false,
-      "context_at_signal": null,
-      "book": "watch",
-      "ts": 1796425891579
-    },
     "ONUSDT|SHORT|1796350536876": {
       "sym": "ONUSDT",
       "side": "SHORT",
@@ -37638,6 +37404,348 @@
       },
       "book": "watch",
       "ts": 1798832705667
+    },
+    "BTCUSDT|LONG|1798733680961": {
+      "sym": "BTCUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.048,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798733653788,
+        "btc_regime": "مختلط",
+        "sentiment_value": 14,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "UNIUSDT|LONG|1798733680961": {
+      "sym": "UNIUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "B",
+      "trade_status": "CLOSED_BE",
+      "res": "W",
+      "r": 0.802,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798733653788,
+        "btc_regime": "مختلط",
+        "sentiment_value": 14,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "FILUSDT|LONG|1798733680961": {
+      "sym": "FILUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.029,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798733653788,
+        "btc_regime": "مختلط",
+        "sentiment_value": 14,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "AVAXUSDT|LONG|1798733680961": {
+      "sym": "AVAXUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_BE",
+      "res": "W",
+      "r": 1.127,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798733653788,
+        "btc_regime": "مختلط",
+        "sentiment_value": 14,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "VIRTUALUSDT|SHORT|1798785265871": {
+      "sym": "VIRTUALUSDT",
+      "side": "SHORT",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_TRAIL",
+      "res": "W",
+      "r": 2.027,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798785246185,
+        "btc_regime": "مختلط",
+        "sentiment_value": 14,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "BNBUSDT|LONG|1798785265871": {
+      "sym": "BNBUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.058,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798785246185,
+        "btc_regime": "مختلط",
+        "sentiment_value": 14,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "AEROUSDT|LONG|1798821102113": {
+      "sym": "AEROUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.025,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798821080985,
+        "btc_regime": "مختلط",
+        "sentiment_value": 15,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "INJUSDT|LONG|1798821102113": {
+      "sym": "INJUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.057,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798821080985,
+        "btc_regime": "مختلط",
+        "sentiment_value": 15,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "HEMIUSDT|LONG|1798821102113": {
+      "sym": "HEMIUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_BE",
+      "res": "W",
+      "r": 0.869,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798821080985,
+        "btc_regime": "مختلط",
+        "sentiment_value": 15,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "ATHUSDT|LONG|1798821102113": {
+      "sym": "ATHUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.038,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798821080985,
+        "btc_regime": "مختلط",
+        "sentiment_value": 15,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "ZAMAUSDT|LONG|1798821102113": {
+      "sym": "ZAMAUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.032,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798821080985,
+        "btc_regime": "مختلط",
+        "sentiment_value": 15,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "NEARUSDT|LONG|1798832702626": {
+      "sym": "NEARUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "B",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.045,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798832683549,
+        "btc_regime": "مختلط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "AAVEUSDT|LONG|1798832702626": {
+      "sym": "AAVEUSDT",
+      "side": "LONG",
+      "grade": "B",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.056,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798832683549,
+        "btc_regime": "مختلط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "ADAUSDT|LONG|1798832702626": {
+      "sym": "ADAUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.059,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798832683549,
+        "btc_regime": "مختلط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "SUIUSDT|LONG|1798832702626": {
+      "sym": "SUIUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.048,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798832683549,
+        "btc_regime": "مختلط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "ZENUSDT|LONG|1798832702626": {
+      "sym": "ZENUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.045,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798832683549,
+        "btc_regime": "مختلط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "LINKUSDT|LONG|1798832702626": {
+      "sym": "LINKUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.043,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798832683549,
+        "btc_regime": "مختلط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
+    },
+    "XPLUSDT|LONG|1798832702626": {
+      "sym": "XPLUSDT",
+      "side": "LONG",
+      "grade": "C",
+      "reach": "A",
+      "trade_status": "CLOSED_STOP",
+      "res": "L",
+      "r": -1.023,
+      "approved_at_signal": false,
+      "context_at_signal": {
+        "captured_at": 1798832683549,
+        "btc_regime": "مختلط",
+        "sentiment_value": null,
+        "news_status": "unavailable",
+        "news_sample_count": 0
+      },
+      "book": "watch",
+      "ts": 1798841125547
     }
   },
   "exec": {
@@ -37648,33 +37756,33 @@
     "count": 62
   },
   "watch": {
-    "wins": 634,
-    "losses": 1302,
+    "wins": 622,
+    "losses": 1314,
     "breakevens": 2,
-    "net_r": -215.86,
+    "net_r": -266.855,
     "count": 1938
   },
   "by_grade": {
     "A": {
-      "wins": 58,
+      "wins": 55,
       "losses": 125,
       "breakevens": 0,
-      "net_r": -27.72,
-      "count": 183
+      "net_r": -36.865,
+      "count": 180
     },
     "B": {
-      "wins": 217,
-      "losses": 452,
+      "wins": 215,
+      "losses": 455,
       "breakevens": 0,
-      "net_r": -90.649,
-      "count": 669
+      "net_r": -101.356,
+      "count": 670
     },
     "C": {
-      "wins": 377,
-      "losses": 769,
+      "wins": 370,
+      "losses": 778,
       "breakevens": 2,
-      "net_r": -113.266,
-      "count": 1148
+      "net_r": -144.409,
+      "count": 1150
     },
     "unknown": {
       "wins": 0,
@@ -37684,7 +37792,7 @@
       "count": 0
     }
   },
-  "updated_at": "2027-01-01 22:45",
+  "updated_at": "2027-01-02 01:05",
   "legacy_unverified": {
     "wins": 0,
     "losses": 0,
